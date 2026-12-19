@@ -1,5 +1,5 @@
 
-# 💊 cronomed
+# 💊 CRONOMED
 
 Gerador automatizado de cronogramas visuais de medicamentos em **R**,
 projetado para transformar prescrições médicas e veterinárias em grades
