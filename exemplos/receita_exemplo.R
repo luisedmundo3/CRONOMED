@@ -1,6 +1,7 @@
-source("R/gerar_cronograma.R")
+library(cronomed)
+library(tibble)
 
-receita_atual <- tibble::tribble(
+receita_atual <- tribble(
   ~medicamento,         ~dose,          ~intervalo_h, ~duracao_dias, ~inicio,
   "Cipro 500 mg",       "1 comp. VO",   12,           10,            "2026-12-18 18:00",
   "Gésico Retard 100",  "1 comp. VO",   12,           5,             "2026-12-18 18:00",
@@ -13,8 +14,9 @@ receita_atual <- tibble::tribble(
 cronograma <- gerar_cronograma(
   receita = receita_atual,
   paciente = "NARUTO",
-  salvar_html = "output/cronograma_geladeira.html"
+  salvar_html = "cronograma_geladeira.html"
 )
 
-# Exibe direto no painel Viewer do RStudio (basta clicar em Export / Print)
+# Exibe no Viewer do RStudio e abre automaticamente no navegador para imprimir (Ctrl + P)
 cronograma
+browseURL("cronograma_geladeira.html")
