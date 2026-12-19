@@ -26,5 +26,3 @@ Instale a versão de desenvolvimento diretamente do GitHub:
 # install.packages("remotes")
 
 remotes::install_github("luisedmundo3/CRONOMED", upgrade = "never")
-
-browseURL("cronograma_geladeira.html")
