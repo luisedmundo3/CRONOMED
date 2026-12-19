@@ -21,7 +21,8 @@ de horários limpas, prontas para impressão em **1 folha A4 Paisagem**.
 
 Instale a versão de desenvolvimento diretamente do GitHub:
 
-\`\`\`r \# Caso ainda não tenha o pacote remotes instalado: \#
-install.packages(“remotes”)
+```r
+# Caso ainda não tenha o pacote remotes instalado:
+# install.packages("remotes")
 
-remotes::install_github(“luisedmundo3/CRONOMED”)
+remotes::install_github("luisedmundo3/CRONOMED", upgrade = "never")
