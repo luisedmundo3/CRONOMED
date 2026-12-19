@@ -1,0 +1,19 @@
+Package: cronomed
+Title: Gerador Automatizado de Cronogramas de Medicamentos
+Version: 0.0.0.9000
+Authors@R: 
+    person("Luis Edmundo", "dos Santos Filho", , "seu_email@exemplo.com", role = c("aut", "cre"))
+Description: Transforma prescricoes medicas e veterinarias em cronogramas
+    visuais otimizados para impressao em folha unica.
+License: MIT + file LICENSE
+Imports: 
+    dplyr,
+    gt,
+    lubridate,
+    magrittr,
+    rlang,
+    stats,
+    tidyr
+Config/roxygen2/version: 8.1.2
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
